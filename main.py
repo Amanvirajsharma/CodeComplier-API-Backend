@@ -101,7 +101,7 @@ async def execute_code(request: CodeExecutionRequest):
                 output="",
                 error=f"Execution timed out after {request.timeout} seconds",
                 execution_time=round(execution_time, 3),
-                success=False
+                success = False
             )
     
     except Exception as e:
